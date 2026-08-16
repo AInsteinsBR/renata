@@ -41,28 +41,28 @@ Use it whenever you're unsure what comes next, after editing a doc (`/renata:sta
 
 ## 📖 Summary of the steps
 
-| # | Step | Time | Command | Result |
-|---|---|---|---|---|
-| 0 | Pre-flight | 10min | — | Environment ready |
-| 0.5 | Adopt (only if you already have a project) | varies | `/renata:adopt` | RENATA adopted over existing code — guide: [`ADOPTION.md`](ADOPTION.md) |
-| 1 | Create project | 5min | — | Initial structure |
-| **1.5** | **Discovery (optional)** | **30-60min** | **`/renata:discovery`** | **`docs/discovery/<date>-<slug>.md`** |
-| 2 | Define the product | 1-2h | `/renata:prd` | `docs/prd/<slug>.md` |
-| 3 | Map personas | 30min each | `/renata:persona` | `docs/business-context/personas.md` |
-| 4 | Map journeys | 30min | `/renata:user-journey` | `docs/business-context/jornada.md` |
-| 5 | Define metrics | 45min | `/renata:metrics` | `docs/business-context/metricas.md` |
-| 6 | Technical decisions (ADRs) | 2-4h | `/renata:adr` | `docs/decisions/ADR-*.md` |
-| **6.5** | **Competitive research (optional)** | **30-60min** | **`/renata:landscape`** | **`docs/research/<date>-landscape.md`** |
-| 7 | Prioritize features | 1h | `/renata:feature-breakdown` | `docs/features/README.md` |
-| 7.5 | Phase the system | 30-45min | `/renata:phase-roadmap` | `docs/roadmap/fases-overview.md` |
-| **7.7** | **Feature behavior (optional)** | **30min per feature** | **`/renata:feature-behavior`** | **`docs/features/F<N>-*.behavior.md`** |
-| 8 | Spec per phase (starts with Phase 0) | 1-2h | `/renata:feature-spec` | `docs/features/F1-*.md` |
-| **8.5** | **Screen design (optional)** | **1-2h** | **`/renata:screens`** | **`docs/design/`** |
-| 9 | Macro roadmap | 1h | `/renata:roadmap-gates` | `docs/roadmap/` |
-| 10 | Technical architecture | 2-3h | `/renata:architecture` | `docs/technical-context/` |
-| 11 | Execution plan | 15min | `/renata:plan-phase` (involves `superpowers:writing-plans`) | `docs/superpowers/plans/` |
-| 12 | Execute | days-weeks | `/renata:execute <phase>` (involves `superpowers:executing-plans` + done gate) | real code |
-| 13 | Phase retro | 1h | `/renata:retro` | `docs/roadmap/fase-N-retro.md` |
+| #       | Step                                       | Time                  | Command                                                                        | Result                                                                  |
+| ------- | ------------------------------------------ | --------------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| 0       | Pre-flight                                 | 10min                 | —                                                                              | Environment ready                                                       |
+| 0.5     | Adopt (only if you already have a project) | varies                | `/renata:adopt`                                                                | RENATA adopted over existing code — guide: [`ADOPTION.md`](ADOPTION.md) |
+| 1       | Create project                             | 5min                  | —                                                                              | Initial structure                                                       |
+| **1.5** | **Discovery (optional)**                   | **30-60min**          | **`/renata:discovery`**                                                        | **`docs/discovery/<date>-<slug>.md`**                                   |
+| 2       | Define the product                         | 1-2h                  | `/renata:prd`                                                                  | `docs/prd/<slug>.md`                                                    |
+| 3       | Map personas                               | 30min each            | `/renata:persona`                                                              | `docs/business-context/personas.md`                                     |
+| 4       | Map journeys                               | 30min                 | `/renata:user-journey`                                                         | `docs/business-context/jornada.md`                                      |
+| 5       | Define metrics                             | 45min                 | `/renata:metrics`                                                              | `docs/business-context/metricas.md`                                     |
+| 6       | Technical decisions (ADRs)                 | 2-4h                  | `/renata:adr`                                                                  | `docs/decisions/ADR-*.md`                                               |
+| **6.5** | **Competitive research (optional)**        | **30-60min**          | **`/renata:landscape`**                                                        | **`docs/research/<date>-landscape.md`**                                 |
+| 7       | Prioritize features                        | 1h                    | `/renata:feature-breakdown`                                                    | `docs/features/README.md`                                               |
+| 7.5     | Phase the system                           | 30-45min              | `/renata:phase-roadmap`                                                        | `docs/roadmap/fases-overview.md`                                        |
+| **7.7** | **Feature behavior (optional)**            | **30min per feature** | **`/renata:feature-behavior`**                                                 | **`docs/features/F<N>-*.behavior.md`**                                  |
+| 8       | Spec per phase (starts with Phase 0)       | 1-2h                  | `/renata:feature-spec`                                                         | `docs/features/F1-*.md`                                                 |
+| **8.5** | **Screen design (optional)**               | **1-2h**              | **`/renata:screens`**                                                          | **`docs/design/`**                                                      |
+| 9       | Macro roadmap                              | 1h                    | `/renata:roadmap-gates`                                                        | `docs/roadmap/`                                                         |
+| 10      | Technical architecture                     | 2-3h                  | `/renata:architecture`                                                         | `docs/technical-context/`                                               |
+| 11      | Execution plan                             | 15min                 | `/renata:plan-phase` (involves `superpowers:writing-plans`)                    | `docs/superpowers/plans/`                                               |
+| 12      | Execute                                    | days-weeks            | `/renata:execute <phase>` (involves `superpowers:executing-plans` + done gate) | real code                                                               |
+| 13      | Phase retro                                | 1h                    | `/renata:retro`                                                                | `docs/roadmap/fase-N-retro.md`                                          |
 
 ---
 
@@ -72,12 +72,12 @@ Use it whenever you're unsure what comes next, after editing a doc (`/renata:sta
 
 ## What you need to have installed
 
-| Tool | What it's for | How to install |
-|---|---|---|
-| **Claude Code** | It's the "IDE" where you'll operate | https://claude.com/claude-code (follow the site, it's 1-click) |
-| **Git** | Version files | You probably already have it. Test: `git --version` |
-| **yq** | ADR enforcement on commit + status line (no fallback — without it the hook validates nothing) | macOS: `brew install yq` · Linux: `sudo apt install yq` |
-| **jq** (or **python3**) | Stage gate + status line (either one is enough) | macOS: `brew install jq` · Linux: `sudo apt install jq` |
+| Tool                    | What it's for                                                                                 | How to install                                                 |
+| ----------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| **Claude Code**         | It's the "IDE" where you'll operate                                                           | https://claude.com/claude-code (follow the site, it's 1-click) |
+| **Git**                 | Version files                                                                                 | You probably already have it. Test: `git --version`            |
+| **yq**                  | ADR enforcement on commit + status line (no fallback — without it the hook validates nothing) | macOS: `brew install yq` · Linux: `sudo apt install yq`        |
+| **jq** (or **python3**) | Stage gate + status line (either one is enough)                                               | macOS: `brew install jq` · Linux: `sudo apt install jq`        |
 
 ## Validation
 
@@ -95,11 +95,11 @@ Missing something? Since 0.4.0, `/renata:init` checks these dependencies on firs
 
 Before moving on, lock in these 3 concepts:
 
-| Term | What it is |
-|---|---|
-| **Living doc** | A document in `docs/` that evolves along with the project. It is NOT "write it and forget it" — it's "write, decide, come back, update". |
-| **Slash command** | A command you type in Claude Code starting with `/`. E.g.: `/renata:prd`. It asks you questions and generates a doc. |
-| **Hook** | A script that runs on its own before each commit, checking that you're not violating old decisions. |
+| Term              | What it is                                                                                                                               |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| **Living doc**    | A document in `docs/` that evolves along with the project. It is NOT "write it and forget it" — it's "write, decide, come back, update". |
+| **Slash command** | A command you type in Claude Code starting with `/`. E.g.: `/renata:prd`. It asks you questions and generates a doc.                     |
+| **Hook**          | A script that runs on its own before each commit, checking that you're not violating old decisions.                                      |
 
 ---
 
@@ -314,12 +314,12 @@ Open `CLAUDE.md` and fill in now:
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| Vague hypothesis ("it'll improve UX") | Force a number. Estimate if you have no data. |
-| Giant scope IN | Decompose into phases. If you're describing a platform with 6 subsystems, pause and use `superpowers:brainstorming`. |
-| No scope OUT | Force it. 3-5 items minimum. |
-| Generic persona ("SMBs") | Pause here, go to Step 3, then come back. |
+| Symptom                               | Solution                                                                                                             |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Vague hypothesis ("it'll improve UX") | Force a number. Estimate if you have no data.                                                                        |
+| Giant scope IN                        | Decompose into phases. If you're describing a platform with 6 subsystems, pause and use `superpowers:brainstorming`. |
+| No scope OUT                          | Force it. 3-5 items minimum.                                                                                         |
+| Generic persona ("SMBs")              | Pause here, go to Step 3, then come back.                                                                            |
 
 ---
 
@@ -329,11 +329,11 @@ Open `CLAUDE.md` and fill in now:
 
 ## 3.1. Define who is primary, secondary, indirect
 
-| Type | Who it is | How many |
-|---|---|---|
-| **Primary** | Suffers the problem most and decides on the solution | 1 |
-| **Secondary** | Affected but with less weight | 0-2 |
-| **Indirect** | Uses it but doesn't buy it (end-user) | 0-1 |
+| Type          | Who it is                                            | How many |
+| ------------- | ---------------------------------------------------- | -------- |
+| **Primary**   | Suffers the problem most and decides on the solution | 1        |
+| **Secondary** | Affected but with less weight                        | 0-2      |
+| **Indirect**  | Uses it but doesn't buy it (end-user)                | 0-1      |
 
 > 💡 **TaskFlow example:**
 >
@@ -349,12 +349,12 @@ Open `CLAUDE.md` and fill in now:
 
 **The command runs 4 turns:**
 
-| Turn | Question |
-|---|---|
-| 1 | Role and context (job, company/situation, routine) |
-| 2 | Specific pain with a **number** + alternatives already tried |
-| 3 | Success criterion (in her own words, as a quote) + anchor phrase |
-| 4 | Anti-personas (who it is **not**) |
+| Turn | Question                                                         |
+| ---- | ---------------------------------------------------------------- |
+| 1    | Role and context (job, company/situation, routine)               |
+| 2    | Specific pain with a **number** + alternatives already tried     |
+| 3    | Success criterion (in her own words, as a quote) + anchor phrase |
+| 4    | Anti-personas (who it is **not**)                                |
 
 ## 3.3. Repeat for secondary and indirect personas
 
@@ -388,11 +388,11 @@ And at the end of the file (a single consolidated section):
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| "The persona is everyone" | Force a specific profile. "Marcos, freelance designer, 32, manages 5 clients across 3 different social networks" is a persona. "Tech freelancers" is not. |
-| Pain without a number | Estimate, even roughly. Without a number, it's a wish. |
-| Technical success criterion ("they'll use our API") | Success is what **she** wants, not what the product does. |
+| Symptom                                             | Solution                                                                                                                                                  |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| "The persona is everyone"                           | Force a specific profile. "Marcos, freelance designer, 32, manages 5 clients across 3 different social networks" is a persona. "Tech freelancers" is not. |
+| Pain without a number                               | Estimate, even roughly. Without a number, it's a wish.                                                                                                    |
+| Technical success criterion ("they'll use our API") | Success is what **she** wants, not what the product does.                                                                                                 |
 
 ---
 
@@ -465,11 +465,11 @@ A table binding each critical point → an observable metric.
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| A journey of only the "during" | The "before" is just as important. It explains why your solution wins. |
-| Mermaid journey too long | If a section has >7 steps, split it into more sections. |
-| Generic critical point ("everything needs to be fast") | Point to **specific** moments. |
+| Symptom                                                | Solution                                                               |
+| ------------------------------------------------------ | ---------------------------------------------------------------------- |
+| A journey of only the "during"                         | The "before" is just as important. It explains why your solution wins. |
+| Mermaid journey too long                               | If a section has >7 steps, split it into more sections.                |
+| Generic critical point ("everything needs to be fast") | Point to **specific** moments.                                         |
 
 ---
 
@@ -485,12 +485,12 @@ A table binding each critical point → an observable metric.
 
 **The command structures into 4 layers:**
 
-| Layer | Key question |
-|---|---|
-| 1. Adoption | Does anyone use it? |
-| 2. Engagement | Do they use it properly? |
-| 3. Value | Does it deliver a result? (this is the decisive metric) |
-| 4. Perceived quality (optional) | Does it feel good to whoever uses it? |
+| Layer                           | Key question                                            |
+| ------------------------------- | ------------------------------------------------------- |
+| 1. Adoption                     | Does anyone use it?                                     |
+| 2. Engagement                   | Do they use it properly?                                |
+| 3. Value                        | Does it deliver a result? (this is the decisive metric) |
+| 4. Perceived quality (optional) | Does it feel good to whoever uses it?                   |
 
 ## 5.2. Be careful with the decisive metric (Layer 3)
 
@@ -515,10 +515,10 @@ It must:
 
 Table:
 
-| Technical metric | Target | Why it matters |
-|---|---|---|
-| App TTFB | <500ms | Marcos abandons it if it's slow |
-| STT latency (if it has voice) | <2s | The conversation breaks above that |
+| Technical metric              | Target | Why it matters                     |
+| ----------------------------- | ------ | ---------------------------------- |
+| App TTFB                      | <500ms | Marcos abandons it if it's slow    |
+| STT latency (if it has voice) | <2s    | The conversation breaks above that |
 
 ## 5.4. Anti-metrics
 
@@ -540,11 +540,11 @@ Who looks at which metric and how often.
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| The decisive metric is NPS | NPS is Layer 4. Find an operational/commercial output metric. |
-| 5 decisive metrics | Force 1. The others become secondary. |
-| Baseline is "we'll find out" | Estimate, even roughly. |
+| Symptom                      | Solution                                                      |
+| ---------------------------- | ------------------------------------------------------------- |
+| The decisive metric is NPS   | NPS is Layer 4. Find an operational/commercial output metric. |
+| 5 decisive metrics           | Force 1. The others become secondary.                         |
+| Baseline is "we'll find out" | Estimate, even roughly.                                       |
 
 > ⛔ **GATE 5→6 (do not skip).** Before touching features, the **ADRs** (Step 6) are
 > mandatory. The PRD + metrics already force technical decisions (database, stack, transport).
@@ -647,7 +647,11 @@ Want the project to use MCP — Jira for tasks, GitHub for PRs, Postgres to quer
 ```json
 {
   "mcpServers": {
-    "jira": { "command": "npx", "args": ["-y", "@some/jira-mcp-server"], "env": { "JIRA_URL": "...", "JIRA_TOKEN": "..." } }
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@some/jira-mcp-server"],
+      "env": { "JIRA_URL": "...", "JIRA_TOKEN": "..." }
+    }
   }
 }
 ```
@@ -695,11 +699,11 @@ The command fires the `@pattern-mapper` agent, which scans the repo across 4 axe
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| ADR "Status: proposed" for weeks | Decide or discard. Eternal proposed is noise. |
-| ADR without alternatives | You didn't make a decision — you made a choice by inertia. Force 2+ alternatives. |
-| Enforcement is only "code review" | Whenever possible, automate it via a hook. Code review forgets. |
+| Symptom                           | Solution                                                                          |
+| --------------------------------- | --------------------------------------------------------------------------------- |
+| ADR "Status: proposed" for weeks  | Decide or discard. Eternal proposed is noise.                                     |
+| ADR without alternatives          | You didn't make a decision — you made a choice by inertia. Force 2+ alternatives. |
+| Enforcement is only "code review" | Whenever possible, automate it via a hook. Code review forgets.                   |
 
 ---
 
@@ -741,13 +745,13 @@ Before `/renata:feature-breakdown`, draft a list of:
 
 > 💡 **TaskFlow example (5 features):**
 >
-> | ID | Name | Category | Effort | Phase | Depends |
-> |---|---|---|---|---|---|
-> | **F1** | **Quick task capture** ⚓ | MUST | L | 0 | — |
-> | F2 | Per-client view | MUST | M | 1 | F1 |
-> | F3 | Deadline notification | MUST | M | 1 | F1 |
-> | F4 | Cloud backup | MUST | S | 2 | F1 |
-> | F5 | Multi-device sync | MUST | L | 2 | F4 |
+> | ID     | Name                      | Category | Effort | Phase | Depends |
+> | ------ | ------------------------- | -------- | ------ | ----- | ------- |
+> | **F1** | **Quick task capture** ⚓ | MUST     | L      | 0     | —       |
+> | F2     | Per-client view           | MUST     | M      | 1     | F1      |
+> | F3     | Deadline notification     | MUST     | M      | 1     | F1      |
+> | F4     | Cloud backup              | MUST     | S      | 2     | F1      |
+> | F5     | Multi-device sync         | MUST     | L      | 2     | F4      |
 
 ## 7.3. Mark features for the anchor set (Phase 0)
 
@@ -756,6 +760,7 @@ value (one closed anchor journey). Mark which features make up Phase 0. The rest
 will be distributed across phases in Step 7.5 (`/renata:phase-roadmap`).
 
 Criteria for the anchor set:
+
 1. ✅ Together, they close ≥1 end-to-end journey
 2. ✅ Each one is a MUST without a doubt
 3. ✅ The set fits into a first short cycle
@@ -779,7 +784,7 @@ Do you have a Product discipline separate from Engineering, or dense business ru
 
 This generates `docs/features/F1-<slug>.behavior.md` with user stories, Gherkin scenarios for the critical points, explicit business rules, observable acceptance criteria, and the anti-behavior ("what it does NOT do") — **with zero technical detail**. It's the clean Product→Engineering handoff.
 
-Then `/renata:feature-spec` reads this behavior, links to it, and covers only the technical *how* (no duplication). A solo dev who is both Product and Engineering can skip this and go straight to `/renata:feature-spec`.
+Then `/renata:feature-spec` reads this behavior, links to it, and covers only the technical _how_ (no duplication). A solo dev who is both Product and Engineering can skip this and go straight to `/renata:feature-spec`.
 
 ## Step 7 validation
 
@@ -792,11 +797,11 @@ Then `/renata:feature-spec` reads this behavior, links to it, and covers only th
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| 10+ features | Merge the smaller ones. |
-| Vague anchor set | Force a choice. "All equal" doesn't fly. |
-| XL anchor set | Reduce the slice. The set must fit into a first short cycle. |
+| Symptom          | Solution                                                     |
+| ---------------- | ------------------------------------------------------------ |
+| 10+ features     | Merge the smaller ones.                                      |
+| Vague anchor set | Force a choice. "All equal" doesn't fly.                     |
+| XL anchor set    | Reduce the slice. The set must fit into a first short cycle. |
 
 ---
 
@@ -989,13 +994,13 @@ If the anchor persona gets stuck at some point, **go back to the brief**. Don't 
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| 25 screens in the initial inventory | You're probably fragmenting too much, or the product is too big for the phase. Go back and reduce. |
-| Screen without an anchor persona cited | The screen exists for nobody. Cut it or bind it. |
-| Scenario B without persona validation | Don't proceed to Step 9. Iterate until the persona approves. |
-| Scenario B accepted Lovable's output as final code | ⚠️ It'll fall over at Step 10 — Lovable chose a stack that may not match the ADRs. Redo it or accept it consciously. |
-| Scenario A with a brief trying to "create a new component" | No. Reuse what the starter already has. If you really need a new one, open `/renata:adr` to authorize it. |
+| Symptom                                                    | Solution                                                                                                             |
+| ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| 25 screens in the initial inventory                        | You're probably fragmenting too much, or the product is too big for the phase. Go back and reduce.                   |
+| Screen without an anchor persona cited                     | The screen exists for nobody. Cut it or bind it.                                                                     |
+| Scenario B without persona validation                      | Don't proceed to Step 9. Iterate until the persona approves.                                                         |
+| Scenario B accepted Lovable's output as final code         | ⚠️ It'll fall over at Step 10 — Lovable chose a stack that may not match the ADRs. Redo it or accept it consciously. |
+| Scenario A with a brief trying to "create a new component" | No. Reuse what the starter already has. If you really need a new one, open `/renata:adr` to authorize it.            |
 
 ---
 
@@ -1009,12 +1014,12 @@ If the anchor persona gets stuck at some point, **go back to the brief**. Don't 
 
 For a new product, usually 3-4:
 
-| Phase | Typical theme |
-|---|---|
+| Phase   | Typical theme                               |
+| ------- | ------------------------------------------- |
 | Phase 0 | Technical spike (validate the biggest risk) |
-| Phase 1 | Single-tenant / single-customer MVP |
-| Phase 2 | Generalization (multi-tenant, SaaS) |
-| Phase 3 | Scale (K8s, optimizations, sovereignty) |
+| Phase 1 | Single-tenant / single-customer MVP         |
+| Phase 2 | Generalization (multi-tenant, SaaS)         |
+| Phase 3 | Scale (K8s, optimizations, sovereignty)     |
 
 > 💡 **TaskFlow:**
 >
@@ -1035,28 +1040,36 @@ Basic template:
 > **Pré-requisito:** <gate da fase anterior>
 
 ## Pra que serve
+
 <2-3 parágrafos>
 
 ## Escopo IN
+
 - ...
 
 ## Escopo OUT (fica para Fase N+1)
+
 - ❌ ...
 
 ## Features que entram
+
 | ID | Feature | Pasta |
 
 ## Gate para Fase N+1
+
 - [ ] critério 1
 - [ ] critério 2
 
 **Anti-critérios (sinais de NÃO-pronto):**
+
 - ...
 
 ## Riscos
+
 | Risco | Prob | Impacto | Mitigação |
 
 ## Tarefas (resumo)
+
 | ID | Tarefa | Tamanho |
 ```
 
@@ -1134,10 +1147,10 @@ When the macro view isn't enough:
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| Stack without an anchor ("we use Postgres") | Why? Force a bound constraint. |
-| Ideal architecture without a phase | Everything that appears in the architecture needs to fit into some roadmap phase. |
+| Symptom                                     | Solution                                                                          |
+| ------------------------------------------- | --------------------------------------------------------------------------------- |
+| Stack without an anchor ("we use Postgres") | Why? Force a bound constraint.                                                    |
+| Ideal architecture without a phase          | Everything that appears in the architecture needs to fit into some roadmap phase. |
 
 ---
 
@@ -1151,25 +1164,25 @@ When the macro view isn't enough:
 >
 > **Always use `/renata:plan-phase`** instead of invoking `superpowers:writing-plans` directly. `/renata:plan-phase` wraps `writing-plans` with 11 prerequisites + an automatic `@architect` review.
 >
-> 📦 **Declared dependency:** the `superpowers` plugin does NOT ship with RENATA. Install it before this step: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-marketplace`. The pre-flight checks for it and aborts if it's missing — do not write the plan by hand as a workaround.
+> 📦 **Declared dependency:** the `superpowers` plugin does NOT ship with RENATA. Install it before this step: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-dev`. The pre-flight checks for it and aborts if it's missing — do not write the plan by hand as a workaround.
 
 ## 11.1. Pre-flight checklist (mandatory before invoking `/renata:plan-phase`)
 
 Confirm **manually** that each item below is ready. If any fails, **DO NOT invoke `/renata:plan-phase`** — fix it first.
 
-| # | Item | How to confirm |
-|---|---|---|
-| 0 | `superpowers` plugin installed (external dependency) | `/plugin` → superpowers appears as installed |
-| 1 | CLAUDE.md has its identity filled in | Open and verify Section 1 has no `{{...}}` |
-| 2 | PRD exists and has a falsifiable hypothesis | `cat docs/prd/*.md \| grep "Hipótese"` |
-| 3 | ≥1 structured persona exists | `ls docs/business-context/personas.md` |
-| 4 | Metrics defined (Layers 1-3 at a minimum) | `cat docs/business-context/metricas.md` |
-| 5 | ≥1 `accepted` ADR | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md` |
-| 6 | The anchor feature has a spec with a phased plan | `ls docs/features/F1-*.md` |
-| 7 | The phase to plan has its own doc | `ls docs/roadmap/fase-N-*.md` |
-| 8 | `rules.yaml` valid | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"` |
-| 9 | No `running` plan for the same phase active | `grep -l "Status:.*running" docs/superpowers/plans/*.md` returns empty |
-| 10 | If the phase has UI: design exists | feature-spec mentions screens/UI → `docs/design/inventory.md` exists (otherwise `/renata:screens`) |
+| #   | Item                                                 | How to confirm                                                                                     |
+| --- | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| 0   | `superpowers` plugin installed (external dependency) | `/plugin` → superpowers appears as installed                                                       |
+| 1   | CLAUDE.md has its identity filled in                 | Open and verify Section 1 has no `{{...}}`                                                         |
+| 2   | PRD exists and has a falsifiable hypothesis          | `cat docs/prd/*.md \| grep "Hipótese"`                                                             |
+| 3   | ≥1 structured persona exists                         | `ls docs/business-context/personas.md`                                                             |
+| 4   | Metrics defined (Layers 1-3 at a minimum)            | `cat docs/business-context/metricas.md`                                                            |
+| 5   | ≥1 `accepted` ADR                                    | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md`                                              |
+| 6   | The anchor feature has a spec with a phased plan     | `ls docs/features/F1-*.md`                                                                         |
+| 7   | The phase to plan has its own doc                    | `ls docs/roadmap/fase-N-*.md`                                                                      |
+| 8   | `rules.yaml` valid                                   | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"`                                    |
+| 9   | No `running` plan for the same phase active          | `grep -l "Status:.*running" docs/superpowers/plans/*.md` returns empty                             |
+| 10  | If the phase has UI: design exists                   | feature-spec mentions screens/UI → `docs/design/inventory.md` exists (otherwise `/renata:screens`) |
 
 > 💡 **TaskFlow example:** when reaching this step for Phase 0, confirm that: the PRD exists (`taskflow.md`), the Marcos persona is in `personas.md`, the metrics have a contained rate, the ADRs cover Postgres + framework + auth, feature F1 is spec'd, `fase-0-spike.md` exists.
 
@@ -1232,12 +1245,12 @@ If something sounds wrong, either refine it directly in the file, or re-invoke `
 
 ## Common pitfalls
 
-| Symptom | Solution |
-|---|---|
-| `/renata:plan-phase` aborts at prerequisite #6 ("anchor feature without a spec") | Go back to Step 8. |
-| `@architect` returns 5+ blockers | A sign that the feature-spec is vague. Refine the spec before re-planning. |
-| A plan with 1500+ lines and rare checkpoints | Re-invoke asking for more granularity (smaller steps). |
-| The plan cites ADR-X but the ADR file doesn't say so | A `writing-plans` error misinterpreting it. Refine the plan manually or open `/renata:adr refinar ADR-X`. |
+| Symptom                                                                          | Solution                                                                                                  |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `/renata:plan-phase` aborts at prerequisite #6 ("anchor feature without a spec") | Go back to Step 8.                                                                                        |
+| `@architect` returns 5+ blockers                                                 | A sign that the feature-spec is vague. Refine the spec before re-planning.                                |
+| A plan with 1500+ lines and rare checkpoints                                     | Re-invoke asking for more granularity (smaller steps).                                                    |
+| The plan cites ADR-X but the ADR file doesn't say so                             | A `writing-plans` error misinterpreting it. Refine the plan manually or open `/renata:adr refinar ADR-X`. |
 
 ---
 
@@ -1277,15 +1290,15 @@ The rest (writing the test, coding, running it, updating the doc) the loop drive
 
 For **each task** in the plan, this 7-step cycle runs. Who executes each step is marked: 🤖 the loop drives · 🧑 you decide.
 
-| # | Step | Who | What happens | What to call |
-|---|---|---|---|---|
-| 1 | **Grab the next task** | 🤖 | The loop reads the next uncompleted task from the plan | — (automatic) |
-| 2 | **Load the relevant ADRs** | 🤖 | The `respecting-adrs` skill activates and injects the ADRs that touch this task | `respecting-adrs` (auto) |
-| 3 | **Red test (red)** | 🤖 | Writes the test **before** the code; runs it; confirms it fails | `superpowers:test-driven-development` (auto) |
-| 4 | **Code + green test (green)** | 🤖 | Implements the minimum to pass; runs the tests; confirms green | TDD (auto) |
-| 5 | **Verify for real (done gate)** | 🤖 | Runs the plan's validation command (doesn't trust "it should work"); the task doesn't close without a green test + a non-blocking hook | `superpowers:verification-before-completion` (the `/renata:execute` gate) |
-| 6 | **Code review** | 🧑→🤖 | Before closing the task | `@code-reviewer` on the diff |
-| 7 | **Update living docs + close the task** | 🤖 | Marks the task as done in the plan; refreshes CLAUDE.md Section 5 (resumable state) | `keeping-docs-alive` (auto) |
+| #   | Step                                    | Who   | What happens                                                                                                                           | What to call                                                              |
+| --- | --------------------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 1   | **Grab the next task**                  | 🤖    | The loop reads the next uncompleted task from the plan                                                                                 | — (automatic)                                                             |
+| 2   | **Load the relevant ADRs**              | 🤖    | The `respecting-adrs` skill activates and injects the ADRs that touch this task                                                        | `respecting-adrs` (auto)                                                  |
+| 3   | **Red test (red)**                      | 🤖    | Writes the test **before** the code; runs it; confirms it fails                                                                        | `superpowers:test-driven-development` (auto)                              |
+| 4   | **Code + green test (green)**           | 🤖    | Implements the minimum to pass; runs the tests; confirms green                                                                         | TDD (auto)                                                                |
+| 5   | **Verify for real (done gate)**         | 🤖    | Runs the plan's validation command (doesn't trust "it should work"); the task doesn't close without a green test + a non-blocking hook | `superpowers:verification-before-completion` (the `/renata:execute` gate) |
+| 6   | **Code review**                         | 🧑→🤖 | Before closing the task                                                                                                                | `@code-reviewer` on the diff                                              |
+| 7   | **Update living docs + close the task** | 🤖    | Marks the task as done in the plan; refreshes CLAUDE.md Section 5 (resumable state)                                                    | `keeping-docs-alive` (auto)                                               |
 
 After step 7: if the next thing in the plan is a **checkpoint**, the loop **pauses** and hands control back to you (a 🧑 step). If not, it goes back to step 1 with the next task.
 
@@ -1298,7 +1311,7 @@ After step 7: if the next thing in the plan is a **checkpoint**, the loop **paus
 
 ## 12.3. Walkthrough — a real TaskFlow task
 
-> 💡 **Context:** Phase 0, feature F1 (quick capture). The plan's first task is: *"F0.1 — POST /tasks endpoint that persists a task with title + cliente_id"*. See the cycle running:
+> 💡 **Context:** Phase 0, feature F1 (quick capture). The plan's first task is: _"F0.1 — POST /tasks endpoint that persists a task with title + cliente_id"_. See the cycle running:
 >
 > 1. **🤖 Grabs the task** F0.1 from `2026-01-15-fase-0-plan.md`.
 > 2. **🤖 `respecting-adrs` activates:** injects ADR-001 (PostgreSQL) and ADR-004 (Repository pattern, not raw ORM in the controller). The loop knows it has to persist via the repository.
@@ -1314,14 +1327,14 @@ After step 7: if the next thing in the plan is a **checkpoint**, the loop **paus
 
 It's not "if" — it's "when". The loop doesn't hide a failure; it stops and shows it to you. What to do:
 
-| Symptom | What to do |
-|---|---|
-| **The test doesn't pass after 2-3 attempts** | Stop trying variations. Trigger `superpowers:systematic-debugging` — it forces hypothesis → test → conclusion instead of guessing. |
-| **The hook blocked the commit** (violated an ADR) | Don't turn off the hook. Either **refactor** to respect the ADR, or open `/renata:adr` to **supersede** the old decision consciously. |
-| **The task revealed an unforeseen structural decision** | Pause the task. Open `/renata:adr <decision>` **before** coding. If in doubt, `@architect` reviews the proposal. |
-| **The task is bigger than the plan said** | Probable scope-creep or wrong estimate. `detecting-scope-creep` should activate; if the real task is XL, go back and break it up in the plan (`/renata:plan-phase` or manual editing). |
-| **The feature's acceptance criterion doesn't match** | `@qa-tester` rejected it. Don't mark the feature as done. Go back to the loop with the missing tasks. |
-| **You don't know if the phase is over** | The phase ends when **all the plan's tasks are `[x]`** AND the **phase gate** (in `docs/roadmap/fase-N-*.md`) is satisfied. Without a green gate, it's not the end of the phase. |
+| Symptom                                                 | What to do                                                                                                                                                                             |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **The test doesn't pass after 2-3 attempts**            | Stop trying variations. Trigger `superpowers:systematic-debugging` — it forces hypothesis → test → conclusion instead of guessing.                                                     |
+| **The hook blocked the commit** (violated an ADR)       | Don't turn off the hook. Either **refactor** to respect the ADR, or open `/renata:adr` to **supersede** the old decision consciously.                                                  |
+| **The task revealed an unforeseen structural decision** | Pause the task. Open `/renata:adr <decision>` **before** coding. If in doubt, `@architect` reviews the proposal.                                                                       |
+| **The task is bigger than the plan said**               | Probable scope-creep or wrong estimate. `detecting-scope-creep` should activate; if the real task is XL, go back and break it up in the plan (`/renata:plan-phase` or manual editing). |
+| **The feature's acceptance criterion doesn't match**    | `@qa-tester` rejected it. Don't mark the feature as done. Go back to the loop with the missing tasks.                                                                                  |
+| **You don't know if the phase is over**                 | The phase ends when **all the plan's tasks are `[x]`** AND the **phase gate** (in `docs/roadmap/fase-N-*.md`) is satisfied. Without a green gate, it's not the end of the phase.       |
 
 ## 12.5. Reference — execution subagents and skills
 
@@ -1347,18 +1360,18 @@ Skills load on their own from the context — you don't need to invoke them:
 
 ## 12.6. Useful slash commands during execution
 
-| When | Command |
-|---|---|
-| Unvalidated technical risk in the middle of a phase | `/renata:spike <question>` |
-| You've accumulated a queue of bugs/debts | `/renata:triage <context>` |
-| You used provisional data in a doc that's worth validating later (without blocking) | inline mark `<!-- TODO[data][impacto]: ... -->` + `/renata:todo sync` |
-| You want to see/prioritize all the pending items in one place | `/renata:todo list` |
-| The phase scope started to look too big | `/renata:phase-scope <phase>` |
-| The current code is blocking the next feature | `/renata:refactor <target>` |
-| An unforeseen structural decision shows up | `/renata:adr <decision>` before coding |
-| An untested business assumption before building ("does anyone want it? will they pay?") | `/renata:assumption-test <assumption>` |
-| The phase delivered a measurable feature — did the hypothesis hold? | `/renata:hypothesis-check [hypothesis]` |
-| The delivered feature didn't move the metric — remove it? | `/renata:hypothesis-check` (decides sunset) |
+| When                                                                                    | Command                                                               |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Unvalidated technical risk in the middle of a phase                                     | `/renata:spike <question>`                                            |
+| You've accumulated a queue of bugs/debts                                                | `/renata:triage <context>`                                            |
+| You used provisional data in a doc that's worth validating later (without blocking)     | inline mark `<!-- TODO[data][impacto]: ... -->` + `/renata:todo sync` |
+| You want to see/prioritize all the pending items in one place                           | `/renata:todo list`                                                   |
+| The phase scope started to look too big                                                 | `/renata:phase-scope <phase>`                                         |
+| The current code is blocking the next feature                                           | `/renata:refactor <target>`                                           |
+| An unforeseen structural decision shows up                                              | `/renata:adr <decision>` before coding                                |
+| An untested business assumption before building ("does anyone want it? will they pay?") | `/renata:assumption-test <assumption>`                                |
+| The phase delivered a measurable feature — did the hypothesis hold?                     | `/renata:hypothesis-check [hypothesis]`                               |
+| The delivered feature didn't move the metric — remove it?                               | `/renata:hypothesis-check` (decides sunset)                           |
 
 ### `/renata:refactor` — a disciplined refactor, not a cleanup
 
@@ -1391,16 +1404,16 @@ Every scope change:
 
 The PRD opens hypotheses; metrics make them falsifiable. But a hypothesis that's never confronted with reality is just an opinion in a doc. Two commands close that loop — they are the method's product-validation backbone (the principle **"Evidence reopens decisions"**), and they're easy to forget precisely because they're not automatic gates. You invoke them on purpose.
 
-**`/renata:assumption-test <assumption>` — *before* building.**
-Takes the PRD and surfaces the **riskiest business assumption** (not the technical one — the Cagan risks: value, viability, usability, feasibility) and designs the **cheapest test that could kill it**. The point is to find out a bet is wrong *before* spending phases on it, not after. Use it when the PRD rests on an untested "someone wants this / will pay for this" — the diamond in the map (Step 8 → "value/viability assumption tested?") is exactly this moment. If the assumption fails, evidence sends you back to the PRD.
+**`/renata:assumption-test <assumption>` — _before_ building.**
+Takes the PRD and surfaces the **riskiest business assumption** (not the technical one — the Cagan risks: value, viability, usability, feasibility) and designs the **cheapest test that could kill it**. The point is to find out a bet is wrong _before_ spending phases on it, not after. Use it when the PRD rests on an untested "someone wants this / will pay for this" — the diamond in the map (Step 8 → "value/viability assumption tested?") is exactly this moment. If the assumption fails, evidence sends you back to the PRD.
 
 **`/renata:interview-kit` + `/renata:interview-debrief` — the interview loop inside the cheapest test.**
 When the cheapest test is a problem interview, these two carry it: the **kit** is a one-page Mom Test field guide (past-and-behavior questions, a NEVER-ask list, signals to listen for) made to be read on your phone — because you won't be at the computer. You record the conversation (your recorder/Meet already transcribes). Back home, the **debrief** takes the transcript and extracts **verbatim** quotes per assumption — spontaneous 🥇 counts, prompted 🥈 barely counts, contaminated 🚫 (said after you pitched) doesn't count — updates the evidence board, and **coaches your questions** so the next interview is better. After N≥3 with a clear pattern, `assumption-test` issues the verdict.
 
-**`/renata:hypothesis-check [hypothesis]` — *after* measuring.**
+**`/renata:hypothesis-check [hypothesis]` — _after_ measuring.**
 Takes **each** PRD hypothesis (never aggregated — N hypotheses, N verdicts) and confronts it with the **real measured number**, forcing an explicit verdict (✅ confirmed · ❌ failed · 🤔 inconclusive) and, for each, a concrete action. If you don't have real data yet, it **stops** and tells you to instrument the metric first — it won't invent a verdict. A failed hypothesis can trigger **sunset** (remove the feature that didn't move the metric) or reopen the PRD/an ADR. This is the arrow that loops back on the map after a measurable feature ships.
 
-Together: `assumption-test` keeps you from building the wrong thing; `hypothesis-check` keeps you from *keeping* the wrong thing. Skipping them is how a "falsifiable hypothesis" quietly becomes a permanent assumption nobody ever checked.
+Together: `assumption-test` keeps you from building the wrong thing; `hypothesis-check` keeps you from _keeping_ the wrong thing. Skipping them is how a "falsifiable hypothesis" quietly becomes a permanent assumption nobody ever checked.
 
 ---
 

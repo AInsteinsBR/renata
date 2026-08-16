@@ -41,28 +41,28 @@ Use sempre que estiver em dúvida sobre o que vem a seguir, depois de editar um 
 
 ## 📖 Sumário das etapas
 
-| #             | Etapa                                         | Tempo                       | Comando                                                                               | Resultado                                       |
-| ------------- | --------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| 0             | Pré-flight                                   | 10min                       | —                                                                                    | Ambiente pronto                                 |
-| 0.5           | Adotar (só se você já tem projeto)           | varia                       | `/renata:adopt`                                                                       | RENATA adotada sobre código existente — guia: [`ADOPTION.pt-br.md`](ADOPTION.pt-br.md) |
-| 1             | Criar projeto                                 | 5min                        | —                                                                                    | Estrutura inicial                               |
-| **1.5** | **Discovery (opcional)**                | **30-60min**          | **`/renata:discovery`**                                                       | **`docs/discovery/<data>-<slug>.md`**   |
-| 2             | Definir produto                               | 1-2h                        | `/renata:prd`                                                                       | `docs/prd/<slug>.md`                          |
-| 3             | Mapear personas                               | 30min cada                  | `/renata:persona`                                                                   | `docs/business-context/personas.md`           |
-| 4             | Mapear jornadas                               | 30min                       | `/renata:user-journey`                                                              | `docs/business-context/jornada.md`            |
-| 5             | Definir métricas                             | 45min                       | `/renata:metrics`                                                                   | `docs/business-context/metricas.md`           |
-| 6             | Decisões técnicas (ADRs)                    | 2-4h                        | `/renata:adr`                                                                       | `docs/decisions/ADR-*.md`                     |
-| **6.5** | **Pesquisa competitiva (opcional)**     | **30-60min**          | **`/renata:landscape`**                                                       | **`docs/research/<data>-landscape.md`** |
-| 7             | Priorizar features                            | 1h                          | `/renata:feature-breakdown`                                                         | `docs/features/README.md`                     |
-| 7.5           | Fasear o sistema                              | 30-45min                    | `/renata:phase-roadmap`                                                             | `docs/roadmap/fases-overview.md`              |
-| **7.7** | **Comportamento da feature (opcional)** | **30min por feature** | **`/renata:feature-behavior`**                                                | **`docs/features/F<N>-*.behavior.md`**  |
-| 8             | Spec por fase (começa pela Fase 0)           | 1-2h                        | `/renata:feature-spec`                                                              | `docs/features/F1-*.md`                       |
-| **8.5** | **Design de telas (opcional)**          | **1-2h**              | **`/renata:screens`**                                                         | **`docs/design/`**                      |
-| 9             | Roadmap macro                                 | 1h                          | `/renata:roadmap-gates` | `docs/roadmap/`                               |
-| 10            | Arquitetura técnica                          | 2-3h                        | `/renata:architecture` | `docs/technical-context/`                     |
-| 11            | Plano de execução                           | 15min                       | `/renata:plan-phase` (envolve `superpowers:writing-plans`)                        | `docs/superpowers/plans/`                     |
-| 12            | Executar                                      | dias-semanas                | `/renata:execute <fase>` (envolve `superpowers:executing-plans` + gate de pronto) | código real                                    |
-| 13            | Retro da fase                                 | 1h                          | `/renata:retro`                                                                     | `docs/roadmap/fase-N-retro.md`                |
+| #       | Etapa                                   | Tempo                 | Comando                                                                           | Resultado                                                                              |
+| ------- | --------------------------------------- | --------------------- | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 0       | Pré-flight                              | 10min                 | —                                                                                 | Ambiente pronto                                                                        |
+| 0.5     | Adotar (só se você já tem projeto)      | varia                 | `/renata:adopt`                                                                   | RENATA adotada sobre código existente — guia: [`ADOPTION.pt-br.md`](ADOPTION.pt-br.md) |
+| 1       | Criar projeto                           | 5min                  | —                                                                                 | Estrutura inicial                                                                      |
+| **1.5** | **Discovery (opcional)**                | **30-60min**          | **`/renata:discovery`**                                                           | **`docs/discovery/<data>-<slug>.md`**                                                  |
+| 2       | Definir produto                         | 1-2h                  | `/renata:prd`                                                                     | `docs/prd/<slug>.md`                                                                   |
+| 3       | Mapear personas                         | 30min cada            | `/renata:persona`                                                                 | `docs/business-context/personas.md`                                                    |
+| 4       | Mapear jornadas                         | 30min                 | `/renata:user-journey`                                                            | `docs/business-context/jornada.md`                                                     |
+| 5       | Definir métricas                        | 45min                 | `/renata:metrics`                                                                 | `docs/business-context/metricas.md`                                                    |
+| 6       | Decisões técnicas (ADRs)                | 2-4h                  | `/renata:adr`                                                                     | `docs/decisions/ADR-*.md`                                                              |
+| **6.5** | **Pesquisa competitiva (opcional)**     | **30-60min**          | **`/renata:landscape`**                                                           | **`docs/research/<data>-landscape.md`**                                                |
+| 7       | Priorizar features                      | 1h                    | `/renata:feature-breakdown`                                                       | `docs/features/README.md`                                                              |
+| 7.5     | Fasear o sistema                        | 30-45min              | `/renata:phase-roadmap`                                                           | `docs/roadmap/fases-overview.md`                                                       |
+| **7.7** | **Comportamento da feature (opcional)** | **30min por feature** | **`/renata:feature-behavior`**                                                    | **`docs/features/F<N>-*.behavior.md`**                                                 |
+| 8       | Spec por fase (começa pela Fase 0)      | 1-2h                  | `/renata:feature-spec`                                                            | `docs/features/F1-*.md`                                                                |
+| **8.5** | **Design de telas (opcional)**          | **1-2h**              | **`/renata:screens`**                                                             | **`docs/design/`**                                                                     |
+| 9       | Roadmap macro                           | 1h                    | `/renata:roadmap-gates`                                                           | `docs/roadmap/`                                                                        |
+| 10      | Arquitetura técnica                     | 2-3h                  | `/renata:architecture`                                                            | `docs/technical-context/`                                                              |
+| 11      | Plano de execução                       | 15min                 | `/renata:plan-phase` (envolve `superpowers:writing-plans`)                        | `docs/superpowers/plans/`                                                              |
+| 12      | Executar                                | dias-semanas          | `/renata:execute <fase>` (envolve `superpowers:executing-plans` + gate de pronto) | código real                                                                            |
+| 13      | Retro da fase                           | 1h                    | `/renata:retro`                                                                   | `docs/roadmap/fase-N-retro.md`                                                         |
 
 ---
 
@@ -72,12 +72,12 @@ Use sempre que estiver em dúvida sobre o que vem a seguir, depois de editar um 
 
 ## O que você precisa ter instalado
 
-| Ferramenta            | Pra que serve                                     | Como instalar                                               |
-| --------------------- | ------------------------------------------------- | ----------------------------------------------------------- |
-| **Claude Code** | É a "IDE" onde você vai operar                  | https://claude.com/claude-code (siga o site, é 1-clique)   |
-| **Git**         | Versionar arquivos                                | Provavelmente já tem. Testar:`git --version`             |
-| **yq**          | Enforcement de ADR no commit + status line (sem fallback — sem ela o hook não valida nada) | macOS:`brew install yq` · Linux: `sudo apt install yq` |
-| **jq** (ou **python3**) | Gate de etapa + status line (basta uma das duas) | macOS: `brew install jq` · Linux: `sudo apt install jq` |
+| Ferramenta              | Pra que serve                                                                              | Como instalar                                            |
+| ----------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------- |
+| **Claude Code**         | É a "IDE" onde você vai operar                                                             | https://claude.com/claude-code (siga o site, é 1-clique) |
+| **Git**                 | Versionar arquivos                                                                         | Provavelmente já tem. Testar:`git --version`             |
+| **yq**                  | Enforcement de ADR no commit + status line (sem fallback — sem ela o hook não valida nada) | macOS:`brew install yq` · Linux: `sudo apt install yq`   |
+| **jq** (ou **python3**) | Gate de etapa + status line (basta uma das duas)                                           | macOS: `brew install jq` · Linux: `sudo apt install jq`  |
 
 ## Validação
 
@@ -95,11 +95,11 @@ Faltou algo? Desde a 0.4.0, o `/renata:init` checa essas dependências no primei
 
 Antes de seguir, fixe esses 3 conceitos:
 
-| Termo                   | O que é                                                                                                                      |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Termo             | O que é                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | **Doc viva**      | Documento em`docs/` que evolui junto com o projeto. NÃO é "escreveu e esqueceu" — é "escreve, decide, volta, atualiza". |
 | **Slash command** | Comando que você digita no Claude Code começando com`/`. Ex: `/renata:prd`. Ele te faz perguntas e gera doc.            |
-| **Hook**          | Script que roda sozinho antes de cada commit, conferindo se você não está violando decisões antigas.                      |
+| **Hook**          | Script que roda sozinho antes de cada commit, conferindo se você não está violando decisões antigas.                    |
 
 ---
 
@@ -314,12 +314,12 @@ Abra `CLAUDE.md` e preencha agora:
 
 ## Pegadinhas comuns
 
-| Sintoma                            | Solução                                                                                               |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Hipótese vaga ("vai melhorar UX") | Força um número. Estime se não tem dado.                                                             |
-| Escopo IN gigante                  | Decompor em fases. Se descrever plataforma com 6 subsistemas, pause e use`superpowers:brainstorming`. |
-| Sem escopo OUT                     | Force. 3-5 itens mínimo.                                                                               |
-| Persona genérica ("PMEs")         | Pause aqui, vá pra Etapa 3, depois volte.                                                              |
+| Sintoma                           | Solução                                                                                               |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Hipótese vaga ("vai melhorar UX") | Força um número. Estime se não tem dado.                                                              |
+| Escopo IN gigante                 | Decompor em fases. Se descrever plataforma com 6 subsistemas, pause e use`superpowers:brainstorming`. |
+| Sem escopo OUT                    | Force. 3-5 itens mínimo.                                                                              |
+| Persona genérica ("PMEs")         | Pause aqui, vá pra Etapa 3, depois volte.                                                             |
 
 ---
 
@@ -329,11 +329,11 @@ Abra `CLAUDE.md` e preencha agora:
 
 ## 3.1. Definir quem é primária, secundária, indireta
 
-| Tipo                  | Quem é                                       | Quantas |
-| --------------------- | --------------------------------------------- | ------- |
+| Tipo           | Quem é                                      | Quantas |
+| -------------- | ------------------------------------------- | ------- |
 | **Primária**   | Sofre mais o problema e decide pela solução | 1       |
-| **Secundária** | Afetada mas com peso menor                    | 0-2     |
-| **Indireta**    | Usa mas não compra (end-user)                | 0-1     |
+| **Secundária** | Afetada mas com peso menor                  | 0-2     |
+| **Indireta**   | Usa mas não compra (end-user)               | 0-1     |
 
 > 💡 **TaskFlow exemplo:**
 >
@@ -349,12 +349,12 @@ Abra `CLAUDE.md` e preencha agora:
 
 **O comando faz 4 turnos:**
 
-| Turno | Pergunta                                                                |
-| ----- | ----------------------------------------------------------------------- |
-| 1     | Papel e contexto (cargo, empresa/situação, rotina)                    |
-| 2     | Dor específica com**número** + alternativas que já tentou      |
+| Turno | Pergunta                                                            |
+| ----- | ------------------------------------------------------------------- |
+| 1     | Papel e contexto (cargo, empresa/situação, rotina)                  |
+| 2     | Dor específica com**número** + alternativas que já tentou           |
 | 3     | Critério de sucesso (em palavras dela, como citação) + frase âncora |
-| 4     | Anti-personas (quem**não** é)                                   |
+| 4     | Anti-personas (quem**não** é)                                       |
 
 ## 3.3. Repetir para personas secundárias e indiretas
 
@@ -388,11 +388,11 @@ E no fim do arquivo (uma única seção consolidada):
 
 ## Pegadinhas comuns
 
-| Sintoma                                              | Solução                                                                                                                                                 |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| "Persona é todo mundo"                              | Force perfil específico. "Marcos, designer freelancer, 32, gerencia 5 clientes em 3 redes sociais diferentes" é persona. "Freelancers de tech" não é. |
-| Dor sem número                                      | Estime, mesmo aproximado. Sem número, é desejo.                                                                                                         |
-| Critério de sucesso técnico ("vai usar nossa API") | Sucesso é o que**ela** quer, não o que produto faz.                                                                                               |
+| Sintoma                                            | Solução                                                                                                                                               |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| "Persona é todo mundo"                             | Force perfil específico. "Marcos, designer freelancer, 32, gerencia 5 clientes em 3 redes sociais diferentes" é persona. "Freelancers de tech" não é. |
+| Dor sem número                                     | Estime, mesmo aproximado. Sem número, é desejo.                                                                                                       |
+| Critério de sucesso técnico ("vai usar nossa API") | Sucesso é o que**ela** quer, não o que produto faz.                                                                                                   |
 
 ---
 
@@ -465,11 +465,11 @@ Tabela amarrando ponto crítico → métrica observável.
 
 ## Pegadinhas comuns
 
-| Sintoma                                               | Solução                                                          |
-| ----------------------------------------------------- | ------------------------------------------------------------------ |
-| Jornada só do "durante"                              | O "antes" é tão importante. Explica por que sua solução ganha. |
-| Mermaid journey muito longo                           | Se uma seção tem >7 passos, fragmenta em mais seções.          |
-| Ponto crítico genérico ("tudo precisa ser rápido") | Aponte momentos**específicos**.                             |
+| Sintoma                                            | Solução                                                        |
+| -------------------------------------------------- | -------------------------------------------------------------- |
+| Jornada só do "durante"                            | O "antes" é tão importante. Explica por que sua solução ganha. |
+| Mermaid journey muito longo                        | Se uma seção tem >7 passos, fragmenta em mais seções.          |
+| Ponto crítico genérico ("tudo precisa ser rápido") | Aponte momentos**específicos**.                                |
 
 ---
 
@@ -485,12 +485,12 @@ Tabela amarrando ponto crítico → métrica observável.
 
 **O comando estrutura em 4 camadas:**
 
-| Camada                            | Pergunta-chave                                   |
-| --------------------------------- | ------------------------------------------------ |
-| 1. Adoção                       | Alguém usa?                                     |
-| 2. Engajamento                    | Usa direito?                                     |
+| Camada                            | Pergunta-chave                                 |
+| --------------------------------- | ---------------------------------------------- |
+| 1. Adoção                         | Alguém usa?                                    |
+| 2. Engajamento                    | Usa direito?                                   |
 | 3. Valor                          | Entrega resultado? (esta é a métrica decisiva) |
-| 4. Qualidade percebida (opcional) | Parece bom pra quem usa?                         |
+| 4. Qualidade percebida (opcional) | Parece bom pra quem usa?                       |
 
 ## 5.2. Cuidado com a métrica decisiva (Camada 3)
 
@@ -515,9 +515,9 @@ Ela tem que:
 
 Tabela:
 
-| Métrica técnica          | Alvo   | Por que importa             |
-| -------------------------- | ------ | --------------------------- |
-| TTFB do app                | <500ms | Marcos abandona se demorar  |
+| Métrica técnica           | Alvo   | Por que importa             |
+| ------------------------- | ------ | --------------------------- |
+| TTFB do app               | <500ms | Marcos abandona se demorar  |
 | Latência STT (se tem voz) | <2s    | Conversa quebra acima disso |
 
 ## 5.4. Anti-métricas
@@ -541,10 +541,10 @@ Quem olha qual métrica e com que frequência.
 ## Pegadinhas comuns
 
 | Sintoma                  | Solução                                                           |
-| ------------------------ | ------------------------------------------------------------------- |
-| Métrica decisiva é NPS | NPS é Camada 4. Encontre métrica de output operacional/comercial. |
-| 5 métricas decisivas    | Força 1. Outras viram secundárias.                                |
-| Baseline "vai descobrir" | Estime, mesmo grosseiro.                                            |
+| ------------------------ | ----------------------------------------------------------------- |
+| Métrica decisiva é NPS   | NPS é Camada 4. Encontre métrica de output operacional/comercial. |
+| 5 métricas decisivas     | Força 1. Outras viram secundárias.                                |
+| Baseline "vai descobrir" | Estime, mesmo grosseiro.                                          |
 
 > ⛔ **GATE 5→6 (não pule).** Antes de tocar em features, as **ADRs** (Etapa 6) são
 > obrigatórias. O PRD + métricas já forçam decisões técnicas (banco, stack, transporte).
@@ -647,7 +647,11 @@ Quer que o projeto use MCP — Jira pra tarefas, GitHub pra PRs, Postgres pra co
 ```json
 {
   "mcpServers": {
-    "jira": { "command": "npx", "args": ["-y", "@some/jira-mcp-server"], "env": { "JIRA_URL": "...", "JIRA_TOKEN": "..." } }
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@some/jira-mcp-server"],
+      "env": { "JIRA_URL": "...", "JIRA_TOKEN": "..." }
+    }
   }
 }
 ```
@@ -695,11 +699,11 @@ O command dispara o agente `@pattern-mapper`, que varre o repo em 4 eixos (arqui
 
 ## Pegadinhas comuns
 
-| Sintoma                            | Solução                                                                     |
-| ---------------------------------- | ----------------------------------------------------------------------------- |
-| ADR "Status: proposed" há semanas | Decide ou descarta. Proposed eterno é ruído.                                |
-| ADR sem alternativas               | Você não tomou decisão — fez escolha por inércia. Force 2+ alternativas. |
-| Enforcement só "code review"      | Sempre que possível, automatize via hook. Code review esquece.               |
+| Sintoma                           | Solução                                                                  |
+| --------------------------------- | ------------------------------------------------------------------------ |
+| ADR "Status: proposed" há semanas | Decide ou descarta. Proposed eterno é ruído.                             |
+| ADR sem alternativas              | Você não tomou decisão — fez escolha por inércia. Force 2+ alternativas. |
+| Enforcement só "code review"      | Sempre que possível, automatize via hook. Code review esquece.           |
 
 ---
 
@@ -741,13 +745,13 @@ Antes do `/renata:feature-breakdown`, liste em rascunho:
 
 > 💡 **TaskFlow exemplo (5 features):**
 >
-> | ID           | Nome                                   | Categoria | Esforço | Fase | Depende |
-> | ------------ | -------------------------------------- | --------- | -------- | ---- | ------- |
-> | **F1** | **Captura rápida de tarefa** ⚓ | MUST      | L        | 0    | —      |
-> | F2           | Visão por cliente                     | MUST      | M        | 1    | F1      |
-> | F3           | Notificação de prazo                 | MUST      | M        | 1    | F1      |
-> | F4           | Backup em nuvem                        | MUST      | S        | 2    | F1      |
-> | F5           | Multi-device sync                      | MUST      | L        | 2    | F4      |
+> | ID     | Nome                            | Categoria | Esforço | Fase | Depende |
+> | ------ | ------------------------------- | --------- | ------- | ---- | ------- |
+> | **F1** | **Captura rápida de tarefa** ⚓ | MUST      | L       | 0    | —       |
+> | F2     | Visão por cliente               | MUST      | M       | 1    | F1      |
+> | F3     | Notificação de prazo            | MUST      | M       | 1    | F1      |
+> | F4     | Backup em nuvem                 | MUST      | S       | 2    | F1      |
+> | F5     | Multi-device sync               | MUST      | L       | 2    | F4      |
 
 ## 7.3. Marcar features para o conjunto-âncora (Fase 0)
 
@@ -780,7 +784,7 @@ Tem uma disciplina de Produto separada de Engenharia, ou regras de negócio dens
 
 Isso gera `docs/features/F1-<slug>.behavior.md` com user stories, cenários Gherkin nos pontos críticos, regras de negócio explícitas, critérios de aceite observáveis, e o anti-comportamento ("o que NÃO faz") — **com zero técnico**. É o handoff limpo Produto→Engenharia.
 
-Depois o `/renata:feature-spec` lê esse comportamento, linka pra ele, e trata só do *como* técnico (sem duplicar). Um solo dev que é Produto e Engenharia ao mesmo tempo pode pular e ir direto pro `/renata:feature-spec`.
+Depois o `/renata:feature-spec` lê esse comportamento, linka pra ele, e trata só do _como_ técnico (sem duplicar). Um solo dev que é Produto e Engenharia ao mesmo tempo pode pular e ir direto pro `/renata:feature-spec`.
 
 ## Validação da Etapa 7
 
@@ -793,10 +797,10 @@ Depois o `/renata:feature-spec` lê esse comportamento, linka pra ele, e trata s
 
 ## Pegadinhas comuns
 
-| Sintoma               | Solução                                                      |
-| --------------------- | -------------------------------------------------------------- |
-| 10+ features          | Junta as menores.                                              |
-| Conjunto-âncora vago | Force escolha. Não dá "todas iguais".                        |
+| Sintoma              | Solução                                                        |
+| -------------------- | -------------------------------------------------------------- |
+| 10+ features         | Junta as menores.                                              |
+| Conjunto-âncora vago | Force escolha. Não dá "todas iguais".                          |
 | Conjunto-âncora XL   | Reduz o slice. O conjunto deve caber num primeiro ciclo curto. |
 
 ---
@@ -990,13 +994,13 @@ Se persona-âncora trava em algum ponto, **volte ao brief**. Não siga pra Etapa
 
 ## Pegadinhas comuns
 
-| Sintoma                                                | Solução                                                                                                             |
-| ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| 25 telas no inventário inicial                        | Provavelmente está fragmentando demais ou produto está grande pra fase. Volte e reduza.                             |
-| Tela sem persona-âncora citada                        | Tela não existe pra ninguém. Cortar ou amarrar.                                                                     |
-| Cenário B sem validação com persona                 | Não siga pra Etapa 9. Itere até persona aprovar.                                                                    |
+| Sintoma                                              | Solução                                                                                                           |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| 25 telas no inventário inicial                       | Provavelmente está fragmentando demais ou produto está grande pra fase. Volte e reduza.                           |
+| Tela sem persona-âncora citada                       | Tela não existe pra ninguém. Cortar ou amarrar.                                                                   |
+| Cenário B sem validação com persona                  | Não siga pra Etapa 9. Itere até persona aprovar.                                                                  |
 | Cenário B aceito output do Lovable como código final | ⚠️ Vai cair na Etapa 10 — Lovable escolheu stack que pode não bater com ADRs. Refazer ou aceitar conscientemente. |
-| Cenário A com brief tentando "criar componente novo"  | Não. Reaproveite o que o starter já tem. Se realmente precisa novo, abra`/renata:adr` autorizando.                |
+| Cenário A com brief tentando "criar componente novo" | Não. Reaproveite o que o starter já tem. Se realmente precisa novo, abra`/renata:adr` autorizando.                |
 
 ---
 
@@ -1010,10 +1014,10 @@ Se persona-âncora trava em algum ponto, **volte ao brief**. Não siga pra Etapa
 
 Pra produto novo, geralmente 3-4:
 
-| Fase   | Tema típico                           |
-| ------ | -------------------------------------- |
-| Fase 0 | Spike técnico (validar maior risco)   |
-| Fase 1 | MVP single-tenant / single-customer    |
+| Fase   | Tema típico                          |
+| ------ | ------------------------------------ |
+| Fase 0 | Spike técnico (validar maior risco)  |
+| Fase 1 | MVP single-tenant / single-customer  |
 | Fase 2 | Generalização (multi-tenant, SaaS)   |
 | Fase 3 | Escala (K8s, otimizações, soberania) |
 
@@ -1036,28 +1040,36 @@ Template básico:
 > **Pré-requisito:** <gate da fase anterior>
 
 ## Pra que serve
+
 <2-3 parágrafos>
 
 ## Escopo IN
+
 - ...
 
 ## Escopo OUT (fica para Fase N+1)
+
 - ❌ ...
 
 ## Features que entram
+
 | ID | Feature | Pasta |
 
 ## Gate para Fase N+1
+
 - [ ] critério 1
 - [ ] critério 2
 
 **Anti-critérios (sinais de NÃO-pronto):**
+
 - ...
 
 ## Riscos
+
 | Risco | Prob | Impacto | Mitigação |
 
 ## Tarefas (resumo)
+
 | ID | Tarefa | Tamanho |
 ```
 
@@ -1135,10 +1147,10 @@ Quando o macro não chega:
 
 ## Pegadinhas comuns
 
-| Sintoma                               | Solução                                                                |
-| ------------------------------------- | ------------------------------------------------------------------------ |
-| Stack sem âncora ("usamos Postgres") | Por quê? Force restrição amarrada.                                    |
-| Arquitetura ideal sem fase            | Tudo que aparece em arquitetura precisa caber em alguma fase do roadmap. |
+| Sintoma                              | Solução                                                                  |
+| ------------------------------------ | ------------------------------------------------------------------------ |
+| Stack sem âncora ("usamos Postgres") | Por quê? Force restrição amarrada.                                       |
+| Arquitetura ideal sem fase           | Tudo que aparece em arquitetura precisa caber em alguma fase do roadmap. |
 
 ---
 
@@ -1152,25 +1164,25 @@ Quando o macro não chega:
 >
 > **Use sempre `/renata:plan-phase`** em vez de invocar `superpowers:writing-plans` direto. O `/renata:plan-phase` envolve o `writing-plans` com 11 pré-requisitos + revisão automática do `@architect`.
 >
-> 📦 **Dependência declarada:** o plugin `superpowers` NÃO vem junto com o RENATA. Instale antes desta etapa: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-marketplace`. O pre-flight checa a presença dele e aborta se faltar — não redija o plano na mão como contorno.
+> 📦 **Dependência declarada:** o plugin `superpowers` NÃO vem junto com o RENATA. Instale antes desta etapa: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-dev`. O pre-flight checa a presença dele e aborta se faltar — não redija o plano na mão como contorno.
 
 ## 11.1. Pré-flight checklist (obrigatório antes de invocar `/renata:plan-phase`)
 
 Confirmar **manualmente** que cada item abaixo está pronto. Se algum falhar, **NÃO invoque `/renata:plan-phase`** — corrija primeiro.
 
-| #  | Item                                         | Como confirmar                                                                                    |
-| -- | -------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| 0  | Plugin `superpowers` instalado (dependência externa) | `/plugin` → superpowers aparece como instalado                                          |
-| 1  | CLAUDE.md tem identidade preenchida          | Abrir e verificar Seção 1 sem`{{...}}`                                                        |
-| 2  | PRD existe e tem hipótese falsificável     | `cat docs/prd/*.md \| grep "Hipótese"`                                                          |
-| 3  | ≥1 persona estruturada existe               | `ls docs/business-context/personas.md`                                                          |
-| 4  | Métricas definidas (Camadas 1-3 no mínimo) | `cat docs/business-context/metricas.md`                                                         |
-| 5  | ≥1 ADR`accepted`                          | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md`                                           |
-| 6  | Feature-âncora tem spec com plano em fases  | `ls docs/features/F1-*.md`                                                                      |
-| 7  | Fase a planejar tem doc própria             | `ls docs/roadmap/fase-N-*.md`                                                                   |
-| 8  | `rules.yaml` válido                       | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"`                                 |
-| 9  | Sem plano`running` da mesma fase ativo     | `grep -l "Status:.*running" docs/superpowers/plans/*.md` retorna vazio                          |
-| 10 | Se a fase tem UI: design existe              | feature-spec menciona telas/UI →`docs/design/inventory.md` existe (senão `/renata:screens`) |
+| #   | Item                                                 | Como confirmar                                                                              |
+| --- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| 0   | Plugin `superpowers` instalado (dependência externa) | `/plugin` → superpowers aparece como instalado                                              |
+| 1   | CLAUDE.md tem identidade preenchida                  | Abrir e verificar Seção 1 sem`{{...}}`                                                      |
+| 2   | PRD existe e tem hipótese falsificável               | `cat docs/prd/*.md \| grep "Hipótese"`                                                      |
+| 3   | ≥1 persona estruturada existe                        | `ls docs/business-context/personas.md`                                                      |
+| 4   | Métricas definidas (Camadas 1-3 no mínimo)           | `cat docs/business-context/metricas.md`                                                     |
+| 5   | ≥1 ADR`accepted`                                     | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md`                                       |
+| 6   | Feature-âncora tem spec com plano em fases           | `ls docs/features/F1-*.md`                                                                  |
+| 7   | Fase a planejar tem doc própria                      | `ls docs/roadmap/fase-N-*.md`                                                               |
+| 8   | `rules.yaml` válido                                  | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"`                             |
+| 9   | Sem plano`running` da mesma fase ativo               | `grep -l "Status:.*running" docs/superpowers/plans/*.md` retorna vazio                      |
+| 10  | Se a fase tem UI: design existe                      | feature-spec menciona telas/UI →`docs/design/inventory.md` existe (senão `/renata:screens`) |
 
 > 💡 **TaskFlow exemplo:** ao chegar nesta etapa para a Fase 0, confirma que: PRD existe (`taskflow.md`), persona Marcos está em `personas.md`, métricas têm contained rate, ADRs cobrem Postgres + framework + auth, feature F1 spec'ada, `fase-0-spike.md` existe.
 
@@ -1233,12 +1245,12 @@ Se algo soar errado, ou refine direto no arquivo, ou re-invoque `/renata:plan-ph
 
 ## Pegadinhas comuns
 
-| Sintoma                                                                         | Solução                                                                                                        |
-| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `/renata:plan-phase` aborta no pré-requisito #6 ("feature âncora sem spec") | Volte à Etapa 8.                                                                                                |
-| `@architect` retorna 5+ bloqueadores                                          | Sinal de que a feature-spec está vaga. Refine spec antes de re-plano.                                           |
-| Plano com 1500+ linhas e checkpoints raros                                      | Re-invoque pedindo mais granularidade (passos menores).                                                          |
-| Plano cita ADR-X mas o arquivo da ADR não diz isso                             | Erro do`writing-plans` interpretando errado. Refine o plano manualmente ou abra `/renata:adr refinar ADR-X`. |
+| Sintoma                                                                     | Solução                                                                                                      |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `/renata:plan-phase` aborta no pré-requisito #6 ("feature âncora sem spec") | Volte à Etapa 8.                                                                                             |
+| `@architect` retorna 5+ bloqueadores                                        | Sinal de que a feature-spec está vaga. Refine spec antes de re-plano.                                        |
+| Plano com 1500+ linhas e checkpoints raros                                  | Re-invoque pedindo mais granularidade (passos menores).                                                      |
+| Plano cita ADR-X mas o arquivo da ADR não diz isso                          | Erro do`writing-plans` interpretando errado. Refine o plano manualmente ou abra `/renata:adr refinar ADR-X`. |
 
 ---
 
@@ -1278,15 +1290,15 @@ O `/renata:execute` faz um **pré-flight** (confirma que há plano aprovado pelo
 
 Para **cada task** do plano, este ciclo de 7 passos roda. Quem executa cada passo está marcado: 🤖 loop conduz · 🧑 você decide.
 
-| # | Passo                                          | Quem   | O que acontece                                                                                                                   | O que chamar                                                                 |
-| - | ---------------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| 1 | **Pega a próxima task**                 | 🤖     | Loop lê a próxima task não-concluída do plano                                                                                | — (automático)                                                             |
-| 2 | **Carrega ADRs relevantes**              | 🤖     | Skill`respecting-adrs` ativa e injeta as ADRs que tocam esta task                                                              | `respecting-adrs` (auto)                                                   |
-| 3 | **Teste vermelho (red)**                 | 🤖     | Escreve o teste**antes** do código; roda; confirma que falha                                                              | `superpowers:test-driven-development` (auto)                               |
-| 4 | **Código + teste verde (green)**        | 🤖     | Implementa o mínimo pra passar; roda os testes; confirma verde                                                                  | TDD (auto)                                                                   |
-| 5 | **Verifica de verdade (gate de pronto)** | 🤖     | Roda comando de validação do plano (não confia em "deve funcionar"); a task não fecha sem teste verde + hook não-bloqueando | `superpowers:verification-before-completion` (gate do `/renata:execute`) |
-| 6 | **Revisão de código**                  | 🧑→🤖 | Antes de fechar a task                                                                                                           | `@code-reviewer` no diff                                                   |
-| 7 | **Atualiza docs vivas + fecha task**     | 🤖     | Marca task como done no plano; atualiza a Seção 5 do CLAUDE.md (estado retomável)                                              | `keeping-docs-alive` (auto)                                                |
+| #   | Passo                                    | Quem  | O que acontece                                                                                                              | O que chamar                                                             |
+| --- | ---------------------------------------- | ----- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| 1   | **Pega a próxima task**                  | 🤖    | Loop lê a próxima task não-concluída do plano                                                                               | — (automático)                                                           |
+| 2   | **Carrega ADRs relevantes**              | 🤖    | Skill`respecting-adrs` ativa e injeta as ADRs que tocam esta task                                                           | `respecting-adrs` (auto)                                                 |
+| 3   | **Teste vermelho (red)**                 | 🤖    | Escreve o teste**antes** do código; roda; confirma que falha                                                                | `superpowers:test-driven-development` (auto)                             |
+| 4   | **Código + teste verde (green)**         | 🤖    | Implementa o mínimo pra passar; roda os testes; confirma verde                                                              | TDD (auto)                                                               |
+| 5   | **Verifica de verdade (gate de pronto)** | 🤖    | Roda comando de validação do plano (não confia em "deve funcionar"); a task não fecha sem teste verde + hook não-bloqueando | `superpowers:verification-before-completion` (gate do `/renata:execute`) |
+| 6   | **Revisão de código**                    | 🧑→🤖 | Antes de fechar a task                                                                                                      | `@code-reviewer` no diff                                                 |
+| 7   | **Atualiza docs vivas + fecha task**     | 🤖    | Marca task como done no plano; atualiza a Seção 5 do CLAUDE.md (estado retomável)                                           | `keeping-docs-alive` (auto)                                              |
 
 Depois do passo 7: se a próxima coisa no plano for um **checkpoint**, o loop **pausa** e devolve pra você (passo 🧑). Se não, volta ao passo 1 com a próxima task.
 
@@ -1299,7 +1311,7 @@ Depois do passo 7: se a próxima coisa no plano for um **checkpoint**, o loop **
 
 ## 12.3. Walkthrough — uma task real do TaskFlow
 
-> 💡 **Contexto:** Fase 0, feature F1 (captura rápida). Plano tem como primeira task: *"F0.1 — endpoint POST /tasks que persiste tarefa com título + cliente_id"*. Veja o ciclo rodando:
+> 💡 **Contexto:** Fase 0, feature F1 (captura rápida). Plano tem como primeira task: _"F0.1 — endpoint POST /tasks que persiste tarefa com título + cliente_id"_. Veja o ciclo rodando:
 >
 > 1. **🤖 Pega a task** F0.1 do `2026-01-15-fase-0-plan.md`.
 > 2. **🤖 `respecting-adrs` ativa:** injeta ADR-001 (PostgreSQL) e ADR-004 (Repository pattern, não ORM cru no controller). O loop sabe que tem que persistir via repositório.
@@ -1315,13 +1327,13 @@ Depois do passo 7: se a próxima coisa no plano for um **checkpoint**, o loop **
 
 Não é "se" — é "quando". O loop não esconde falha; ele para e te mostra. O que fazer:
 
-| Sintoma                                                    | O que fazer                                                                                                                                                                               |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Teste não passa depois de 2-3 tentativas**        | Pare de tentar variações. Acione`superpowers:systematic-debugging` — ele força hipótese → teste → conclusão em vez de chute.                                                    |
-| **Hook bloqueou o commit** (violou ADR)              | Não desligue o hook. Ou**refatora** pra respeitar a ADR, ou abre `/renata:adr` pra **superseding** consciente da decisão antiga.                                          |
-| **A task revelou decisão estrutural não-prevista** | Pause a task. Abra`/renata:adr <decisão>` **antes** de codar. Se tiver dúvida, `@architect` revisa a proposta.                                                                |
-| **A task está maior do que o plano dizia**          | Provável scope-creep ou estimativa errada.`detecting-scope-creep` deve ativar; se a task real é XL, volte e quebre no plano (`/renata:plan-phase` ou edição manual).              |
-| **Critério de aceite da feature não bate**         | `@qa-tester` reprovou. Não marque a feature como pronta. Volte ao loop com as tasks que faltam.                                                                                        |
+| Sintoma                                            | O que fazer                                                                                                                                                           |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Teste não passa depois de 2-3 tentativas**       | Pare de tentar variações. Acione`superpowers:systematic-debugging` — ele força hipótese → teste → conclusão em vez de chute.                                          |
+| **Hook bloqueou o commit** (violou ADR)            | Não desligue o hook. Ou**refatora** pra respeitar a ADR, ou abre `/renata:adr` pra **superseding** consciente da decisão antiga.                                      |
+| **A task revelou decisão estrutural não-prevista** | Pause a task. Abra`/renata:adr <decisão>` **antes** de codar. Se tiver dúvida, `@architect` revisa a proposta.                                                        |
+| **A task está maior do que o plano dizia**         | Provável scope-creep ou estimativa errada.`detecting-scope-creep` deve ativar; se a task real é XL, volte e quebre no plano (`/renata:plan-phase` ou edição manual).  |
+| **Critério de aceite da feature não bate**         | `@qa-tester` reprovou. Não marque a feature como pronta. Volte ao loop com as tasks que faltam.                                                                       |
 | **Você não sabe se a fase acabou**                 | A fase termina quando**todas as tasks do plano estão `[x]`** E o **gate da fase** (em `docs/roadmap/fase-N-*.md`) está satisfeito. Sem gate verde, não é fim de fase. |
 
 ## 12.5. Referência — subagents e skills da execução
@@ -1348,18 +1360,18 @@ Skills carregam sozinhas pelo contexto — você não precisa invocar:
 
 ## 12.6. Slash commands úteis durante execução
 
-| Quando                                                                       | Comando                                                                   |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Risco técnico não validado no meio da fase                                 | `/renata:spike <pergunta>`                                              |
-| Acumulou fila de bugs/débitos                                               | `/renata:triage <contexto>`                                             |
-| Usou dado provisório num doc que convém validar depois (sem travar)        | marca inline`<!-- TODO[data][impacto]: ... -->` + `/renata:todo sync` |
-| Quer ver/priorizar todas as pendências num lugar só                        | `/renata:todo list`                                                     |
-| Escopo da fase começou a parecer grande demais                              | `/renata:phase-scope <fase>`                                            |
-| Código atual emperrando próxima feature                                    | `/renata:refactor <alvo>`                                               |
-| Decisão estrutural não-prevista aparece                                    | `/renata:adr <decisão>` antes de codar                                 |
-| Premissa de negócio não-testada antes de construir ("alguém quer? paga?") | `/renata:assumption-test <premissa>`                                    |
-| Fase entregou feature mensurável — a hipótese se confirmou?               | `/renata:hypothesis-check [hipótese]`                                  |
-| Feature entregue não moveu a métrica — remover?                           | `/renata:hypothesis-check` (decide sunset)                              |
+| Quando                                                                    | Comando                                                               |
+| ------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Risco técnico não validado no meio da fase                                | `/renata:spike <pergunta>`                                            |
+| Acumulou fila de bugs/débitos                                             | `/renata:triage <contexto>`                                           |
+| Usou dado provisório num doc que convém validar depois (sem travar)       | marca inline`<!-- TODO[data][impacto]: ... -->` + `/renata:todo sync` |
+| Quer ver/priorizar todas as pendências num lugar só                       | `/renata:todo list`                                                   |
+| Escopo da fase começou a parecer grande demais                            | `/renata:phase-scope <fase>`                                          |
+| Código atual emperrando próxima feature                                   | `/renata:refactor <alvo>`                                             |
+| Decisão estrutural não-prevista aparece                                   | `/renata:adr <decisão>` antes de codar                                |
+| Premissa de negócio não-testada antes de construir ("alguém quer? paga?") | `/renata:assumption-test <premissa>`                                  |
+| Fase entregou feature mensurável — a hipótese se confirmou?               | `/renata:hypothesis-check [hipótese]`                                 |
+| Feature entregue não moveu a métrica — remover?                           | `/renata:hypothesis-check` (decide sunset)                            |
 
 ### `/renata:refactor` — um refactor disciplinado, não uma faxina
 
@@ -1392,16 +1404,16 @@ Toda mudança de escopo:
 
 O PRD abre hipóteses; as métricas as tornam falsificáveis. Mas uma hipótese que nunca é confrontada com a realidade é só uma opinião num doc. Dois comandos fecham esse loop — são a espinha dorsal de validação de produto do método (o princípio **"Evidência reabre decisões"**), e são fáceis de esquecer justamente por não serem gates automáticos. Você os invoca de propósito.
 
-**`/renata:assumption-test <suposição>` — *antes* de construir.**
-Pega o PRD e expõe a **suposição de negócio mais arriscada** (não a técnica — os riscos de Cagan: valor, viabilidade, usabilidade, exequibilidade) e desenha o **teste mais barato capaz de matá-la**. O ponto é descobrir que uma aposta está errada *antes* de gastar fases nela, não depois. Use quando o PRD se apoia num "alguém quer isso / vai pagar por isso" não testado — o losango no mapa (Etapa 8 → "suposição de valor/viabilidade testada?") é exatamente esse momento. Se a suposição falha, a evidência te manda de volta pro PRD.
+**`/renata:assumption-test <suposição>` — _antes_ de construir.**
+Pega o PRD e expõe a **suposição de negócio mais arriscada** (não a técnica — os riscos de Cagan: valor, viabilidade, usabilidade, exequibilidade) e desenha o **teste mais barato capaz de matá-la**. O ponto é descobrir que uma aposta está errada _antes_ de gastar fases nela, não depois. Use quando o PRD se apoia num "alguém quer isso / vai pagar por isso" não testado — o losango no mapa (Etapa 8 → "suposição de valor/viabilidade testada?") é exatamente esse momento. Se a suposição falha, a evidência te manda de volta pro PRD.
 
 **`/renata:interview-kit` + `/renata:interview-debrief` — o loop de entrevista dentro do teste mais barato.**
 Quando o teste mais barato é uma entrevista de problema, esses dois a carregam: o **kit** é um roteiro de campo Mom Test de 1 página (perguntas de passado-e-comportamento, lista do que NUNCA perguntar, sinais pra escutar) feito pra ler no celular — porque você não vai estar no computador. Você grava a conversa (seu gravador/Meet já transcreve). De volta, o **debrief** pega a transcrição e extrai citações **verbatim** por premissa — espontânea 🥇 conta, provocada 🥈 conta pouco, contaminada 🚫 (dita depois de você pitchear) não conta —, atualiza o board de evidência e **critica as suas perguntas** pra próxima entrevista ser melhor. Depois de N≥3 com padrão claro, o `assumption-test` dá o veredicto.
 
-**`/renata:hypothesis-check [hipótese]` — *depois* de medir.**
+**`/renata:hypothesis-check [hipótese]` — _depois_ de medir.**
 Pega **cada** hipótese do PRD (nunca agregada — N hipóteses, N veredictos) e a confronta com o **número real medido**, forçando um veredicto explícito (✅ confirmada · ❌ falhou · 🤔 inconclusiva) e, pra cada um, uma ação concreta. Se você ainda não tem dado real, ele **para** e te manda instrumentar a métrica antes — não inventa veredicto. Uma hipótese que falha pode disparar **sunset** (remover a feature que não moveu a métrica) ou reabrir o PRD/um ADR. É a seta que volta no mapa depois que uma feature mensurável é entregue.
 
-Juntos: o `assumption-test` te impede de construir a coisa errada; o `hypothesis-check` te impede de *manter* a coisa errada. Pulá-los é como uma "hipótese falsificável" vira silenciosamente uma suposição permanente que ninguém nunca checou.
+Juntos: o `assumption-test` te impede de construir a coisa errada; o `hypothesis-check` te impede de _manter_ a coisa errada. Pulá-los é como uma "hipótese falsificável" vira silenciosamente uma suposição permanente que ninguém nunca checou.
 
 ---
 

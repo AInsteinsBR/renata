@@ -30,7 +30,7 @@ O RENATA vive numa interseção que ninguém mais ocupa:
 
 1. **Frameworks de produto** (Cagan, Torres, Lean) ensinam a decidir o que construir — mas param na fronteira do código. A decisão vira slide; o código nasce órfão do porquê.
 2. **Ferramentas de AI coding / vibe-coding** geram código rápido — mas sem método: sem persona, sem métrica, sem decisão registrada. Velocidade acumulando juros.
-3. **O RENATA é a ponte, com enforcement:** o método de produto vai *até dentro* do código — a ADR bloqueia o commit que a viola, o hook cobra o gate, a hipótese volta pra ser falsificada. O porquê sobrevive à implementação.
+3. **O RENATA é a ponte, com enforcement:** o método de produto vai _até dentro_ do código — a ADR bloqueia o commit que a viola, o hook cobra o gate, a hipótese volta pra ser falsificada. O porquê sobrevive à implementação.
 
 **Pra quem é:** founder solo ou time pequeno PM+dev construindo com IA, que quer rigor de produto sem ter uma organização de produto.
 **O que NÃO é:** não é gestão de projeto (não substitui o Scrum/kanban do time), não é gerador de código, não é curso de produto — é o método entre a sua ideia e o código que a IA escreve.
@@ -44,7 +44,7 @@ O RENATA vive numa interseção que ninguém mais ocupa:
 /plugin install renata@ainsteins
 ```
 
-> **Dependência declarada:** `/renata:plan-phase` (Etapa 11) e `/renata:execute` (Etapa 12) embrulham as skills `writing-plans` / `executing-plans` do plugin [`superpowers`](https://github.com/obra/superpowers) — que **não** vem junto com o RENATA. Instale-o também: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-marketplace`. Os dois comandos checam a presença dele no pre-flight e abortam com instrução se estiver faltando. Tooling recomendado pro enforcement completo dos hooks: `jq` (ou `python3`) pro gate de etapa, `yq` pras regras de ADR (`brew install jq yq`).
+> **Dependência declarada:** `/renata:plan-phase` (Etapa 11) e `/renata:execute` (Etapa 12) embrulham as skills `writing-plans` / `executing-plans` do plugin [`superpowers`](https://github.com/obra/superpowers) — que **não** vem junto com o RENATA. Instale-o também: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-dev`. Os dois comandos checam a presença dele no pre-flight e abortam com instrução se estiver faltando. Tooling recomendado pro enforcement completo dos hooks: `jq` (ou `python3`) pro gate de etapa, `yq` pras regras de ADR (`brew install jq yq`).
 
 ## Começar um projeto
 

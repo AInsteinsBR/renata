@@ -20,7 +20,7 @@
 
 > **R**ecord · **E**vidence · **N**ame · **A**nchor · **T**est · **A**utomate.
 
-**RENATA** is a product method that ties **persona → metric → ADR → code**, shipped as a Claude Code plugin. It takes you from "I have an idea" to "code running in production" without losing the *why* behind each decision along the way.
+**RENATA** is a product method that ties **persona → metric → ADR → code**, shipped as a Claude Code plugin. It takes you from "I have an idea" to "code running in production" without losing the _why_ behind each decision along the way.
 
 > Created by **Eric Luque** · Born at **Ecotrace Solutions** · Maintained by **AInsteins** — https://www.ainsteins.com.br
 
@@ -30,7 +30,7 @@ RENATA lives at an intersection nobody else occupies:
 
 1. **Product frameworks** (Cagan, Torres, Lean) teach you to decide what to build — but stop at the code's border. The decision becomes a slide; the code is born orphaned from its why.
 2. **AI coding / vibe-coding tools** generate code fast — but with no method: no persona, no metric, no recorded decision. Speed accruing interest.
-3. **RENATA is the bridge, with enforcement:** the product method reaches *inside* the code — the ADR blocks the commit that violates it, the hook collects the gate, the hypothesis comes back to be falsified. The why survives the implementation.
+3. **RENATA is the bridge, with enforcement:** the product method reaches _inside_ the code — the ADR blocks the commit that violates it, the hook collects the gate, the hypothesis comes back to be falsified. The why survives the implementation.
 
 **Who it's for:** a solo founder or a small PM+dev team building with AI, who wants product rigor without a product org.
 **What it is NOT:** not project management (it doesn't replace your team's Scrum/kanban), not a code generator, not a product course — it's the method between your idea and your AI-written code.
@@ -44,7 +44,7 @@ RENATA lives at an intersection nobody else occupies:
 /plugin install renata@ainsteins
 ```
 
-> **Declared dependency:** `/renata:plan-phase` (Step 11) and `/renata:execute` (Step 12) wrap the [`superpowers`](https://github.com/obra/superpowers) plugin's `writing-plans` / `executing-plans` skills — it does **not** ship with RENATA. Install it too: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-marketplace`. Both commands check for it in pre-flight and abort with instructions if it's missing. Recommended tooling for full hook enforcement: `jq` (or `python3`) for the stage gate, `yq` for ADR rules (`brew install jq yq`).
+> **Declared dependency:** `/renata:plan-phase` (Step 11) and `/renata:execute` (Step 12) wrap the [`superpowers`](https://github.com/obra/superpowers) plugin's `writing-plans` / `executing-plans` skills — it does **not** ship with RENATA. Install it too: `/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-dev`. Both commands check for it in pre-flight and abort with instructions if it's missing. Recommended tooling for full hook enforcement: `jq` (or `python3`) for the stage gate, `yq` for ADR rules (`brew install jq yq`).
 
 ## Start a project
 
