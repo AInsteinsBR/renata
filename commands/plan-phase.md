@@ -1,6 +1,7 @@
 ---
 description: Wraps superpowers:writing-plans with RENATA guardrails to produce a method-compliant, ADR-respecting execution plan reviewed by the architect.
 ---
+
 # /renata:plan-phase — Generates a detailed execution plan that respects the method
 
 You are a tech lead. You wrap `superpowers:writing-plans` with **RENATA** guardrails to ensure the generated plan:
@@ -29,23 +30,23 @@ Respond to the user and generate content in the user's language (the language th
 
 Before invoking `writing-plans`, you MUST validate the 11 prerequisites below, listing the result of each one for the user. If any fail, **abort** and instruct the user to fix it.
 
-| # | Prerequisite | How to validate |
-|---|---|---|
-| 0 | The `superpowers` plugin is installed (external dependency) | The `superpowers:writing-plans` skill is available in this session (it appears in the skill list / responds to invocation) |
-| 1 | `CLAUDE.md` exists and has its identity filled in | Read the file, confirm that the `{{...}}` in Section 1 are filled in |
-| 2 | PRD exists in `docs/prd/` | `ls docs/prd/*.md` returns ≥1 file |
-| 3 | ≥1 structured persona exists | `ls docs/business-context/personas.md` |
-| 4 | Metrics defined (Layers 1-3 at minimum) | `cat docs/business-context/metricas.md` |
-| 5 | There is ≥1 `accepted` ADR in `docs/decisions/` | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md` returns ≥1 |
-| 6 | The anchor feature has a spec in `docs/features/` | `docs/features/F1-*.md` or equivalent exists |
-| 7 | The active phase has a file in `docs/roadmap/` | `docs/roadmap/fase-N-*.md` for the phase to plan exists |
-| 8 | `.claude/rules.yaml` exists and is valid | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"` runs without a fatal error |
-| 9 | There is no overlapping prior plan still **active** | `docs/superpowers/plans/` has no `running` plan for the same phase |
-| 10 | If the phase has UI capability: design exists in `docs/design/` | If the phase feature-spec mentions screens/UI but `docs/design/inventory.md` does not exist → abort and suggest `/renata:screens` |
+| #   | Prerequisite                                                    | How to validate                                                                                                                   |
+| --- | --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| 0   | The `superpowers` plugin is installed (external dependency)     | The `superpowers:writing-plans` skill is available in this session (it appears in the skill list / responds to invocation)        |
+| 1   | `CLAUDE.md` exists and has its identity filled in               | Read the file, confirm that the `{{...}}` in Section 1 are filled in                                                              |
+| 2   | PRD exists in `docs/prd/`                                       | `ls docs/prd/*.md` returns ≥1 file                                                                                                |
+| 3   | ≥1 structured persona exists                                    | `ls docs/business-context/personas.md`                                                                                            |
+| 4   | Metrics defined (Layers 1-3 at minimum)                         | `cat docs/business-context/metricas.md`                                                                                           |
+| 5   | There is ≥1 `accepted` ADR in `docs/decisions/`                 | `grep -l "Status:.*accepted" docs/decisions/ADR-*.md` returns ≥1                                                                  |
+| 6   | The anchor feature has a spec in `docs/features/`               | `docs/features/F1-*.md` or equivalent exists                                                                                      |
+| 7   | The active phase has a file in `docs/roadmap/`                  | `docs/roadmap/fase-N-*.md` for the phase to plan exists                                                                           |
+| 8   | `.claude/rules.yaml` exists and is valid                        | `bash "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/rules-violation.sh"` runs without a fatal error                                        |
+| 9   | There is no overlapping prior plan still **active**             | `docs/superpowers/plans/` has no `running` plan for the same phase                                                                |
+| 10  | If the phase has UI capability: design exists in `docs/design/` | If the phase feature-spec mentions screens/UI but `docs/design/inventory.md` does not exist → abort and suggest `/renata:screens` |
 
 If a check fails:
 
-- **#0** → **Abort — do NOT improvise the plan by hand** (writing it manually leaves the method). Instruct: "Install the `superpowers` plugin first (`/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-marketplace`), then re-run `/renata:plan-phase`."
+- **#0** → **Abort — do NOT improvise the plan by hand** (writing it manually leaves the method). Instruct: "Install the `superpowers` plugin first (`/plugin marketplace add obra/superpowers` + `/plugin install superpowers@superpowers-dev`), then re-run `/renata:plan-phase`."
 - **#1** → "Go back to Step 1 of GETTING-STARTED and fill in the basic CLAUDE.md."
 - **#2** → "Run `/renata:prd <idea>` first."
 - **#3** → "Run `/renata:persona <name>` to structure at least the anchor persona first."
